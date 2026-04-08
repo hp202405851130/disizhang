@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>定位展示知识点视图</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+
+        /* 父容器：相对定位，作为子元素的定位基准 */
+        .container {
+            width: 1000px;
+            height: 600px;
+            margin: 50px auto;
+            border: 1px solid #eee;
+            position: relative;
+            background-color: #f9f9f9;
+        }
+        .center-icon {
+            width: 280px;
+            height: 180px;
+            background-image: url('./html5-css3-icon.png'); 
+            background-size: cover;
+            position: relative;
+            top50%;
+            top: 210px;
+            z-index: 10; 
+            border-radius: 50%;
+        }
+        .card {
+            width: 280px;
+            padding: 20px;
+            background-color: #bdc3c7;
+            border-radius: 8px;
+            position: absolute;
+            z-index: 5;
+        }
+        .card-top {
+            top: 50px;
+            left: 360px;
+        }
+        .card-left {
+            bottom: 50px;
+            left: 100px;
+        }
+        .card-right {
+            bottom: 50px;
+            right: 100px;
+        }
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 8px;
+        }
+        .card ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .card ul li {
+            margin: 8px 0;
+            color: #34495e;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="center-icon"></div>
+        <div class="card card-top">
+            <h3>HTML基础和HTML5</h3>
+            <ul>
+                <li>HTML标签与属性</li>
+                <li>HTML5多媒体（视频和音频）</li>
+                <li>HTML5图像类型（画布和SVG）</li>
+                <li>HTML5地理定位</li>
+                <li>HTML5表单</li>
+            </ul>
+        </div>
+        <div class="card card-left">
+            <h3>CSS基础和CSS3</h3>
+            <ul>
+                <li>CSS选择器</li>
+                <li>CSS样式</li>
+                <li>CSS模型与定位</li>
+                <li>CSS3 2D与3D转换</li>
+                <li>CSS3过渡与动画</li>
+                <li>CSS3多列边框效果</li>
+            </ul>
+        </div>
+        <div class="card card-right">
+            <h3>JavaScript</h3>
+            <ul>
+                <li>基础类型</li>
+                <li>运算符</li>
+                <li>基础语句</li>
+                <li>DOM对象</li>
+                <li>BOM对象</li>
+                <li>事件</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
